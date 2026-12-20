@@ -12,4 +12,4 @@ Before building:
 
 **Share Your Ideas**
   
-<img width="1480" height="888" alt="image" src="https://github.com/user-attachments/assets/ce55f950-2d1f-4863-9504-670d3bc4fca4" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/ce55f950-2d1f-4863-9504-670d3bc4fca4" />
